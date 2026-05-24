@@ -1,0 +1,15 @@
+name: DonutSus
+version: '1.0'
+main: org.zakjava.donutSus.DonutSus
+api-version: '1.21'
+authors: [ zak ]
+description: A /sus plugin that allows you to spectate players finding bases on your server
+folia-supported: true
+commands:
+  sus:
+    description: Open sus records for players
+    usage: /sus
+    permission: donutsus.sus
+permissions:
+  donutsus.sus:
+    default: op

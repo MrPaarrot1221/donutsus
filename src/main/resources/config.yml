@@ -1,0 +1,13 @@
+sus:
+  deep-y: 10
+  shallow-y: 30
+  deep-trip-threshold: 2
+  deep-logout-window-seconds: 20
+  continuous-mining-seconds: 180
+  mining-idle-reset-seconds: 60
+  track-creative: false
+  gui-title: "sus"
+spectator-restriction:
+  enabled: true
+  max-distance: 100
+  actionbar-message: "&cStay within 100 blocks of them."
